@@ -1,2 +1,2 @@
-# Facebook-UI-Clone-WebTech-Project
+# Facebook UI WebTech Project
 Facebook UI Clone – WebTech Project
